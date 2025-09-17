@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- font awesome file link  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- custom css file link  -->
+    <link rel="stylesheet" href="style.css">
+
+    <title>AgriLens | Plant Disease Detector</title>
+</head>
+
+<!-- Other pages (like Home) -->
+<body class="servics-page">
+
+<body>
+
+    <header class="header">
+        <!-- logo name  -->
+        <a href="#" class="logo"><i class="fas fa-tree"></i>TREE.</a>
+
+        <!-- navbar icons  -->
+        <div class="fas fa-bars"></div>
+        <!-- navbar link  -->
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="why.html">WHY US</a></li>
+                <li><a href="working.html">WORKING</a></li>
+                <li><a href="team.html">TEAM</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- service section start  -->
+
+    <section id="servics" class="service">
+
+        <!-- heading  -->
+        <h1 class="heading">Working Of The Model</h1>
+
+        <div class="row">
+
+            <!-- service images  -->
+            <div class="images">
+                <img src="./images/plant-1.png" alt="">
+            </div>
+            <!-- service heading & text   -->
+            <div class="content">
+                <p>The Plant Disease Detector using ESP32 with Camera Module works by combining IoT hardware, computer vision, 
+                    and machine learning into one connected system. The goal is to capture plant leaf images, send them to a server, 
+                    analyze them for possible diseases, and then return the results to the user in real-time.</p>
+                <p>The working process begins with the ESP32-CAM module, a compact and powerful microcontroller that comes
+                     with a built-in camera. Once powered on, the ESP32 initializes its camera and connects to a Wi-Fi network. 
+                     The microcontroller is programmed using the Arduino IDE, where we write code to handle camera initialization, 
+                     capture images, compress them, and send them over HTTP requests to the backend server.</p>
+                <p>On the server side, we use Python Flask, a lightweight web framework, to build the backend. 
+                    The Flask application is responsible for receiving images from the ESP32 and passing them to a machine 
+                    learning/deep learning model for disease detection. This model is typically trained using a dataset of plant 
+                    leaf images (for example, the PlantVillage dataset), which contains thousands of samples of healthy and diseased leaves.</p>
+                <p>The machine learning model (commonly a Convolutional Neural Network, CNN) is trained to learn the patterns, textures, and 
+                    color variations that distinguish healthy leaves from diseased ones. When a new image arrives from the ESP32, the Flask 
+                    backend preprocesses it—resizing, normalizing, or converting it into the correct format—and then feeds it into the trained
+                     model. The model outputs predictions, such as whether the leaf is healthy or infected with a specific disease (e.g., blight,
+                      rust, mildew, etc.).</p>
+                <p>Finally, Flask sends the results back to the user interface, which can be viewed on any browser. The web page displays
+                    the uploaded plant image along with the classification result and, optionally, recommendations for treatment or preventive 
+                    care.</p>
+                
+            <h2>What We've Used</h2>
+                <p> 1. Hardware Components:<br>
+                    > ESP32-CAM Module: A low-cost microcontroller with built-in Wi-Fi and an OV2640 camera, used for capturing plant leaf images and sending 
+                    them over the internet.<br>
+                    > Power Supply (Battery/USB): To run the ESP32 module in the field.<br>
+                    > Soil Moisture Detector: Can measure environmental data like temperature or humidity to improve disease predictions.
+                    <br><br>
+                    2. Software & Programming:<br>
+                    > Arduino IDE: Used to code the ESP32 for camera initialization, image capture, and Wi-Fi communication.<br>
+                    > Python Flask: A lightweight backend web framework that handles communication between ESP32 and the ML model, 
+                    provides endpoints for image uploads, and serves a web interface.
+                </p>
+            </div>
+        </div>
+        <div class="row">
+
+    <!-- footer section start  -->
+
+    <section class="footer">
+
+        <!-- footer heading  -->
+        <h1>Created By |Jasinthni Thiruppathi| Keerthika Reji | Dharshika Gavaskar |</h1>
+
+    </section>
+    <!-- footer section end  -->
+
+    <!-- jquery file link  -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- custom js file link  -->
+    <script src="./js/main.js"></script>
+
+</body>
+
+</html>
